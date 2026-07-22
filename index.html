@@ -1,0 +1,2216 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LOOKPINK | Diseños Exclusivos</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+
+--rosa:#d88ba2;
+--rosaClaro:#f9e3ea;
+--verde:#839472;
+--verdeClaro:#a4b295;
+--beige:#f7f3ee;
+--blanco:#ffffff;
+--texto:#444;
+
+--sombra:0 12px 30px rgba(0,0,0,.10);
+
+}
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:var(--beige);
+color:var(--texto);
+overflow-x:hidden;
+
+}
+
+/*=============================
+HEADER
+==============================*/
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:rgba(255,255,255,.88);
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 3px 15px rgba(0,0,0,.05);
+
+z-index:999;
+
+}
+
+.logo{
+
+font-size:38px;
+
+font-family:"Cormorant Garamond",serif;
+
+font-weight:bold;
+
+color:var(--verde);
+
+}
+
+nav{
+
+display:flex;
+
+gap:18px;
+
+align-items:center;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:#444;
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:var(--verde);
+
+}
+
+.btnMenu{
+
+padding:10px 20px;
+
+border:none;
+
+border-radius:25px;
+
+background:var(--verde);
+
+color:white;
+
+cursor:pointer;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.btnMenu:hover{
+
+background:var(--rosa);
+
+}
+
+.oculto{
+
+display:none;
+
+}
+
+/*=============================
+HERO
+==============================*/
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:
+
+linear-gradient(rgba(247,243,238,.70),rgba(247,243,238,.85)),
+
+url("https://i.pinimg.com/736x/c0/2a/de/c02ade71d9aaa1bf995a3209f3e328a7.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+padding:20px;
+
+}
+
+.heroTexto{
+
+max-width:720px;
+
+background:white;
+
+padding:60px;
+
+border-radius:35px;
+
+text-align:center;
+
+box-shadow:var(--sombra);
+
+}
+
+.heroTexto span{
+
+display:block;
+
+font-size:14px;
+
+letter-spacing:4px;
+
+text-transform:uppercase;
+
+color:var(--verde);
+
+margin-bottom:18px;
+
+}
+
+.heroTexto h1{
+
+font-size:70px;
+
+font-family:"Cormorant Garamond",serif;
+
+color:var(--verde);
+
+margin-bottom:20px;
+
+}
+
+.heroTexto p{
+
+font-size:17px;
+
+line-height:1.8;
+
+margin-bottom:35px;
+
+}
+
+.btnPrincipal{
+
+padding:15px 40px;
+
+border:none;
+
+border-radius:35px;
+
+background:var(--verde);
+
+color:white;
+
+font-size:16px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.btnPrincipal:hover{
+
+background:var(--rosa);
+
+transform:translateY(-4px);
+
+}
+
+/*=============================
+CONTENEDORES
+==============================*/
+
+.contenedor{
+
+padding:120px 8%;
+
+}
+
+.contenedor h2{
+
+font-size:48px;
+
+font-family:"Cormorant Garamond",serif;
+
+color:var(--verde);
+
+text-align:center;
+
+margin-bottom:15px;
+
+}
+
+.subtitulo{
+
+text-align:center;
+
+margin-bottom:40px;
+
+color:#777;
+
+}
+
+/*=============================
+BARRA DE BUSCADOR Y FILTROS
+=============================*/
+
+.buscadorContenedor{
+
+display:flex;
+
+justify-content:center;
+
+gap: 15px;
+
+margin-bottom:50px;
+
+flex-wrap: wrap;
+
+}
+
+.buscadorInput{
+
+width:100%;
+
+max-width:450px;
+
+padding:14px 22px;
+
+border:2px solid var(--verdeClaro);
+
+border-radius:30px;
+
+font-size:16px;
+
+outline:none;
+
+background:white;
+
+transition:.3s;
+
+box-shadow:0 5px 15px rgba(0,0,0,.03);
+
+}
+
+.buscadorInput:focus{
+
+border-color:var(--verde);
+
+box-shadow:0 5px 20px rgba(131,148,114,.2);
+
+}
+
+.btnVerTodos {
+padding: 14px 25px;
+border: 2px solid var(--verde);
+border-radius: 30px;
+background: white;
+color: var(--verde);
+font-weight: 600;
+cursor: pointer;
+transition: .3s;
+}
+
+.btnVerTodos:hover {
+background: var(--verde);
+color: white;
+}
+
+/*=============================
+CATEGORÍAS EN MOVIMIENTO (CLICKABLES)
+=============================*/
+
+.gridCategorias{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+gap:30px;
+
+}
+
+.categoria{
+
+background:white;
+
+padding:30px 20px;
+
+border-radius:30px;
+
+text-align:center;
+
+box-shadow:var(--sombra);
+
+transition:.35s;
+
+display: flex;
+
+flex-direction: column;
+
+align-items: center;
+
+cursor: pointer;
+
+}
+
+.categoria:hover{
+
+transform:translateY(-10px);
+
+box-shadow: 0 18px 35px rgba(131,148,114,.25);
+
+}
+
+.iconoAnimado {
+width: 90px;
+height: 90px;
+border-radius: 50%;
+overflow: hidden;
+margin-bottom: 20px;
+border: 3px solid var(--verde);
+animation: flotar 3s ease-in-out infinite;
+box-shadow: 0 8px 20px rgba(131,148,114,.3);
+}
+
+.iconoAnimado img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: transform 0.5s ease;
+}
+
+.categoria:hover .iconoAnimado img {
+transform: scale(1.15) rotate(5deg);
+}
+
+@keyframes flotar {
+0%, 100% {
+transform: translateY(0);
+}
+50% {
+transform: translateY(-8px);
+}
+}
+
+.categoria h3{
+
+font-size:26px;
+
+font-family:"Cormorant Garamond",serif;
+
+color:var(--verde);
+
+margin-bottom:10px;
+
+}
+
+.categoria p{
+
+color:#666;
+
+font-size:14px;
+
+line-height:1.5;
+
+}
+
+/*=============================
+PRODUCTOS
+=============================*/
+
+.gridProductos{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:35px;
+
+}
+
+.producto{
+
+background:white;
+
+border-radius:30px;
+
+overflow:hidden;
+
+box-shadow:var(--sombra);
+
+transition:.35s;
+
+display:flex;
+
+flex-direction:column;
+
+height: 100%;
+
+}
+
+.producto:hover{
+
+transform:translateY(-8px);
+
+}
+
+.contenedorImagenProducto {
+padding: 12px;
+background: white;
+border-bottom: 3px solid var(--verdeClaro);
+}
+
+.producto img{
+
+width:100%;
+
+height:250px;
+
+object-fit:cover;
+
+border-radius: 18px;
+
+border: 3px solid var(--verde);
+
+}
+
+.producto h3{
+
+font-family:"Cormorant Garamond",serif;
+
+font-size:26px;
+
+padding:18px 25px 8px;
+
+color:var(--verde);
+
+}
+
+.producto p{
+
+padding:0 25px;
+
+color:#666;
+
+flex:1;
+
+line-height:1.5;
+
+font-size: 14px;
+
+}
+
+.producto h4{
+
+padding:15px 25px;
+
+color:var(--rosa);
+
+font-size:20px;
+
+}
+
+.producto button{
+
+margin:0 25px 12px;
+
+padding:12px;
+
+border:none;
+
+border-radius:30px;
+
+background:var(--verde);
+
+color:white;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.producto button:hover{
+
+background:var(--rosa);
+
+}
+
+.btnEliminarProducto {
+
+background: #d9534f !important;
+
+margin-top: 0 !important;
+
+margin-bottom: 25px !important;
+
+}
+
+.btnEliminarProducto:hover {
+
+background: #c9302c !important;
+
+}
+
+/*=============================
+BOTÓN CARRITO
+==============================*/
+
+.carrito{
+
+position:fixed;
+
+bottom:30px;
+
+right:30px;
+
+width:70px;
+
+height:70px;
+
+border:none;
+
+border-radius:50%;
+
+background:var(--verde);
+
+color:white;
+
+font-size:28px;
+
+cursor:pointer;
+
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+z-index:900;
+
+transition:.3s;
+
+}
+
+.carrito:hover{
+
+transform:scale(1.08);
+
+background:var(--rosa);
+
+}
+
+/*=============================
+PANEL CARRITO
+==============================*/
+
+.panelCarrito{
+
+position:fixed;
+
+top:0;
+
+right:-420px;
+
+width:400px;
+
+max-width:100%;
+
+height:100vh;
+
+background:white;
+
+box-shadow:-10px 0 30px rgba(0,0,0,.15);
+
+transition:.4s;
+
+display:flex;
+
+flex-direction:column;
+
+padding:25px;
+
+z-index:9999;
+
+}
+
+.panelCarrito.abierto{
+
+right:0;
+
+}
+
+.panelHeader{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:25px;
+
+}
+
+.panelHeader h2{
+
+font-family:"Cormorant Garamond",serif;
+
+font-size:34px;
+
+color:var(--verde);
+
+}
+
+.panelHeader span{
+
+font-size:30px;
+
+cursor:pointer;
+
+}
+
+.listaCarrito{
+
+flex:1;
+
+overflow:auto;
+
+}
+
+.itemCarrito{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:12px 0;
+
+border-bottom:1px solid #eee;
+
+}
+
+.panelFooter{
+
+margin-top:20px;
+
+border-top:1px solid #ddd;
+
+padding-top:20px;
+
+}
+
+.btnWhatsapp{
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+border-radius:30px;
+
+background:#25d366;
+
+color:white;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+}
+
+/*==================================
+MODALES
+==================================*/
+
+.modal{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.45);
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+backdrop-filter:blur(8px);
+
+z-index:99999;
+
+}
+
+.modal.activo{
+
+display:flex;
+
+}
+
+.modalContenido{
+
+background:white;
+
+width:430px;
+
+max-width:95%;
+
+padding:40px;
+
+border-radius:30px;
+
+box-shadow:0 20px 45px rgba(0,0,0,.18);
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+position:relative;
+
+animation:aparecer .35s;
+
+}
+
+@keyframes aparecer{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.modalContenido h2{
+
+font-family:"Cormorant Garamond",serif;
+
+font-size:38px;
+
+color:var(--verde);
+
+text-align:center;
+
+margin-bottom:10px;
+
+}
+
+.modalContenido input,
+
+.modalContenido textarea,
+.modalContenido select{
+
+padding:15px;
+
+border:1px solid #ddd;
+
+border-radius:15px;
+
+font-size:15px;
+
+outline:none;
+
+background: white;
+
+}
+
+.modalContenido input:focus,
+
+.modalContenido textarea:focus,
+.modalContenido select:focus{
+
+border-color:var(--verde);
+
+}
+
+.adminPanel{
+
+width:550px;
+
+max-height: 90vh;
+overflow-y: auto;
+
+}
+
+.adminPanel textarea{
+
+height:90px;
+
+resize:none;
+
+}
+
+.cerrar{
+
+position:absolute;
+
+top:18px;
+
+right:25px;
+
+font-size:28px;
+
+cursor:pointer;
+
+color:#888;
+
+}
+
+.cerrar:hover{
+
+color:var(--rosa);
+
+}
+
+.btnSecundario{
+
+padding:14px;
+
+border:none;
+
+border-radius:30px;
+
+background:var(--rosaClaro);
+
+color:var(--verde);
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.btnSecundario:hover{
+
+background:var(--rosa);
+
+color:white;
+
+}
+
+/*==================================
+FOOTER
+==================================*/
+
+footer{
+
+margin-top:100px;
+
+padding:60px 20px;
+
+background:var(--verde);
+
+color:white;
+
+text-align:center;
+
+}
+
+footer h2{
+
+font-family:"Cormorant Garamond",serif;
+
+font-size:40px;
+
+margin-bottom:15px;
+
+}
+
+footer p{
+
+opacity:.9;
+
+}
+
+/*==================================
+RESPONSIVE
+==================================*/
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+
+gap:15px;
+
+padding:20px;
+
+}
+
+nav{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.heroTexto{
+
+padding:35px;
+
+}
+
+.heroTexto h1{
+
+font-size:48px;
+
+}
+
+.panelCarrito{
+
+width:100%;
+
+}
+
+.modalContenido{
+
+padding:30px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!--==================================
+HEADER
+===================================-->
+
+<header>
+
+<div class="logo">
+
+🌸 LOOKPINK
+
+</div>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+
+<a href="#categorias">Categorías</a>
+
+<a href="#productos">Colección</a>
+
+<button id="abrirLogin" class="btnMenu">
+
+Mi Cuenta
+
+</button>
+
+<button id="btnAdmin" class="btnMenu oculto">
+
+Administrador
+
+</button>
+
+</nav>
+
+</header>
+
+<!--==================================
+HERO
+===================================-->
+
+<section id="inicio" class="hero">
+
+<div class="heroTexto">
+
+<span>A TU ESTILO · JOYAS </span>
+
+<h1>LOOKPINK</h1>
+
+<p>
+
+Para un momento unico,
+
+para convertir cada momento especial
+
+en un recuerdo inolvidable.
+
+</p>
+
+<button id="verProductos" class="btnPrincipal">
+
+Ver Colección
+
+</button>
+
+</div>
+
+</section>
+
+<!--==================================
+CATEGORÍAS (DINÁMICAS DESDE FIREBASE)
+===================================-->
+
+<section id="categorias" class="contenedor">
+
+<h2>Categorías</h2>
+
+<p class="subtitulo">
+
+Toca cualquier categoría para ver sus productos exclusivos.
+
+</p>
+
+<div class="gridCategorias" id="gridCategorias">
+<!-- Se cargan dinámicamente -->
+</div>
+
+</section>
+
+<!--==================================
+PRODUCTOS
+===================================-->
+
+<section id="productos" class="contenedor">
+
+<h2>Nuestra Colección</h2>
+
+<p class="subtitulo">
+
+Todos nuestros productos se cargan automáticamente desde Firebase.
+
+</p>
+
+<!-- BARRA DE BUSCADOR Y FILTROS -->
+<div class="buscadorContenedor">
+<input type="text" id="inputBuscador" class="buscadorInput" placeholder="🔍 Buscar producto por nombre o categoría...">
+<button id="btnVerTodos" class="btnVerTodos">Ver todos</button>
+</div>
+
+<div id="listaProductos" class="gridProductos">
+
+</div>
+
+</section>
+
+<!--==================================
+BOTÓN CARRITO
+===================================-->
+
+<button id="abrirCarrito" class="carrito">
+
+🛒
+
+</button>
+
+<!--==================================
+PANEL CARRITO
+===================================-->
+
+<div id="panelCarrito" class="panelCarrito">
+
+<div class="panelHeader">
+
+<h2>Mi carrito</h2>
+
+<span id="cerrarCarrito">
+
+✕
+
+</span>
+
+</div>
+
+<div id="listaCarrito" class="listaCarrito">
+
+</div>
+
+<div class="panelFooter">
+
+<h3 id="totalCarrito">
+
+Total: $0
+
+</h3>
+
+<button id="enviarWhatsapp" class="btnWhatsapp">
+
+Enviar pedido por WhatsApp
+
+</button>
+
+</div>
+
+</div>
+
+<!--==================================
+LOGIN MODAL
+===================================-->
+
+<div id="modalLogin" class="modal">
+
+<div class="modalContenido">
+
+<span id="cerrarLogin" class="cerrar">
+
+✕
+
+</span>
+
+<h2>Mi Cuenta</h2>
+
+<input type="email" id="correo" placeholder="Correo electrónico">
+
+<input type="password" id="password" placeholder="Contraseña">
+
+<button id="btnLogin" class="btnPrincipal">
+
+Iniciar sesión
+
+</button>
+
+<button id="btnRegistro" class="btnSecundario">
+
+Crear cuenta
+
+</button>
+
+<button id="btnSalir" class="btnSecundario oculto">
+
+Cerrar sesión
+
+</button>
+
+<p id="mensaje"></p>
+
+</div>
+
+</div>
+
+<!--==================================
+PANEL ADMIN MODAL
+===================================-->
+
+<div id="modalAdmin" class="modal">
+
+<div class="modalContenido adminPanel">
+
+<span id="cerrarAdmin" class="cerrar">✕</span>
+
+<h2>Administrador</h2>
+
+<hr style="border:0; border-top:1px solid #eee; margin-bottom:10px;">
+<h3 style="font-family:'Cormorant Garamond',serif; color:var(--verde); font-size:22px;">Agregar Nuevo Producto</h3>
+
+<input id="nombreProducto" placeholder="Nombre del producto">
+
+<input id="precioProducto" type="number" placeholder="Precio">
+
+<input id="imagenProducto" placeholder="URL de la imagen del producto">
+
+<select id="categoriaProducto">
+<option value="">Selecciona categoría</option>
+<option value="Anillos">Anillos</option>
+<option value="Collares">Collares</option>
+<option value="Aros">Aros</option>
+<option value="Pulseras">Pulseras</option>
+</select>
+
+<textarea id="descripcionProducto" placeholder="Descripción"></textarea>
+
+<button id="guardarProducto" class="btnPrincipal">
+
+Agregar producto
+
+</button>
+
+<hr style="border:0; border-top:1px solid #eee; margin-top:15px; margin-bottom:10px;">
+<h3 style="font-family:'Cormorant Garamond',serif; color:var(--verde); font-size:22px;">Cambiar Foto de Categoría</h3>
+
+<select id="selectCategoriaCambio">
+<option value="">Selecciona categoría a modificar</option>
+<option value="Anillos">Anillos</option>
+<option value="Collares">Collares</option>
+<option value="Aros">Aros</option>
+<option value="Pulseras">Pulseras</option>
+</select>
+
+<input id="nuevaImagenCategoria" placeholder="Nueva URL de la imagen de categoría">
+
+<button id="guardarFotoCategoria" class="btnSecundario">
+Actualizar foto de categoría
+</button>
+
+</div>
+
+</div>
+
+<!--==================================
+FOOTER
+===================================-->
+
+<footer>
+
+<h2>LOOKPINK</h2>
+
+<p>
+
+Diseños exclusivos hechos con amor 🌸
+
+</p>
+
+</footer>
+
+<!--==================================
+FIREBASE & SCRIPTS
+===================================-->
+
+<script type="module">
+
+import { initializeApp }
+
+from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+
+import {
+
+getFirestore,
+collection,
+addDoc,
+getDocs,
+doc,
+updateDoc,
+setDoc,
+getDoc,
+deleteDoc
+
+}
+
+from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+
+import {
+
+getAuth,
+createUserWithEmailAndPassword,
+signInWithEmailAndPassword,
+onAuthStateChanged,
+signOut
+
+}
+
+from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+
+/*==================================
+FIREBASE CONFIG
+===================================*/
+
+const firebaseConfig={
+
+apiKey:"AIzaSyDVDscJU6gfanROzJTLxNarid9T1Rwir1M",
+
+authDomain:"mimiarc-bfd0d.firebaseapp.com",
+
+projectId:"mimiarc-bfd0d",
+
+storageBucket:"mimiarc-bfd0d.firebasestorage.app",
+
+messagingSenderId:"203170230100",
+
+appId:"1:203170230100:web:a2090dabb63173d8b6a2c1",
+
+measurementId:"G-KY67TCXHVC"
+
+};
+
+const app=initializeApp(firebaseConfig);
+
+const db=getFirestore(app);
+
+const auth=getAuth(app);
+
+const ADMIN="admin@mimiarc.com";
+
+/*==================================
+VARIABLES
+===================================*/
+
+let productos=[];
+
+let carrito=[];
+
+let esAdmin = false;
+
+// Imágenes por defecto para las categorías
+let imagenesCategorias = {
+"Anillos": "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=300",
+"Collares": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=300",
+"Aros": "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=300",
+"Pulseras": "https://images.unsplash.com/photo-1611591478371-30e4fe31171f?w=300"
+};
+
+const listaProductos=document.getElementById("listaProductos");
+
+const gridCategorias=document.getElementById("gridCategorias");
+
+const listaCarrito=document.getElementById("listaCarrito");
+
+const totalCarrito=document.getElementById("totalCarrito");
+
+const panelCarrito=document.getElementById("panelCarrito");
+
+const abrirCarrito=document.getElementById("abrirCarrito");
+
+const cerrarCarrito=document.getElementById("cerrarCarrito");
+
+const modalLogin=document.getElementById("modalLogin");
+
+const modalAdmin=document.getElementById("modalAdmin");
+
+const abrirLogin=document.getElementById("abrirLogin");
+
+const btnAdmin=document.getElementById("btnAdmin");
+
+const btnSalir=document.getElementById("btnSalir");
+
+const mensaje=document.getElementById("mensaje");
+
+const inputBuscador = document.getElementById("inputBuscador");
+
+const btnVerTodos = document.getElementById("btnVerTodos");
+
+/*==================================
+ABRIR Y CERRAR CARRITO
+==================================*/
+
+abrirCarrito.onclick=()=>{
+
+panelCarrito.classList.add("abierto");
+
+};
+
+cerrarCarrito.onclick=()=>{
+
+panelCarrito.classList.remove("abierto");
+
+};
+
+/*==================================
+LOGIN
+==================================*/
+
+abrirLogin.onclick=()=>{
+
+modalLogin.classList.add("activo");
+
+};
+
+document.getElementById("cerrarLogin").onclick=()=>{
+
+modalLogin.classList.remove("activo");
+
+};
+
+document.getElementById("cerrarAdmin").onclick=()=>{
+
+modalAdmin.classList.remove("activo");
+
+};
+
+/*==================================
+CREAR CUENTA
+==================================*/
+
+document.getElementById("btnRegistro").onclick=async()=>{
+
+const correo=document.getElementById("correo").value;
+
+const password=document.getElementById("password").value;
+
+try{
+
+await createUserWithEmailAndPassword(auth,correo,password);
+
+mensaje.innerHTML="Cuenta creada correctamente 💖";
+
+}catch(error){
+
+mensaje.innerHTML=error.message;
+
+}
+
+};
+
+/*==================================
+INICIAR SESIÓN
+==================================*/
+
+document.getElementById("btnLogin").onclick=async()=>{
+
+const correo=document.getElementById("correo").value;
+
+const password=document.getElementById("password").value;
+
+try{
+
+await signInWithEmailAndPassword(auth,correo,password);
+
+modalLogin.classList.remove("activo");
+
+}catch(error){
+
+mensaje.innerHTML=error.message;
+
+}
+
+};
+
+/*==================================
+CERRAR SESIÓN
+==================================*/
+
+btnSalir.onclick=()=>{
+
+signOut(auth);
+
+};
+
+/*==================================
+DETECTAR USUARIO
+==================================*/
+
+onAuthStateChanged(auth,(user)=>{
+
+if(user){
+
+btnSalir.classList.remove("oculto");
+
+abrirLogin.innerHTML=user.email;
+
+if(user.email===ADMIN){
+
+esAdmin = true;
+
+btnAdmin.classList.remove("oculto");
+
+} else {
+
+esAdmin = false;
+
+}
+
+}else{
+
+btnSalir.classList.add("oculto");
+
+btnAdmin.classList.add("oculto");
+
+abrirLogin.innerHTML="Mi Cuenta";
+
+esAdmin = false;
+
+}
+
+renderizarProductos(productos);
+
+});
+
+/*==================================
+ABRIR PANEL ADMIN
+==================================*/
+
+btnAdmin.onclick=()=>{
+
+modalAdmin.classList.add("activo");
+
+};
+
+/*==================================
+GUARDAR PRODUCTO
+==================================*/
+
+document.getElementById("guardarProducto").onclick=async()=>{
+
+const nombre=document.getElementById("nombreProducto").value;
+
+const precio=Number(document.getElementById("precioProducto").value);
+
+const imagen=document.getElementById("imagenProducto").value;
+
+const categoria=document.getElementById("categoriaProducto").value;
+
+const descripcion=document.getElementById("descripcionProducto").value;
+
+if(
+nombre===""||
+precio<=0||
+imagen===""||
+categoria===""
+){
+
+alert("Completa todos los campos correctamente.");
+
+return;
+
+}
+
+await addDoc(collection(db,"productos"),{
+
+name:nombre,
+
+price:precio,
+
+img:imagen,
+
+category:categoria,
+
+description:descripcion
+
+});
+
+alert("Producto agregado correctamente 🌸");
+
+document.getElementById("nombreProducto").value="";
+document.getElementById("precioProducto").value="";
+document.getElementById("imagenProducto").value="";
+document.getElementById("categoriaProducto").value="";
+document.getElementById("descripcionProducto").value="";
+
+modalAdmin.classList.remove("activo");
+
+cargarProductos();
+
+};
+
+/*==================================
+ACTUALIZAR FOTO DE CATEGORÍA
+==================================*/
+
+document.getElementById("guardarFotoCategoria").onclick=async()=>{
+
+const catSeleccionada = document.getElementById("selectCategoriaCambio").value;
+
+const nuevaUrl = document.getElementById("nuevaImagenCategoria").value;
+
+if(!catSeleccionada || !nuevaUrl){
+
+alert("Selecciona una categoría e ingresa una URL válida.");
+
+return;
+
+}
+
+try{
+
+// Guardar en Firestore colección config, documento categorias
+await setDoc(doc(db, "config", "categorias"), {
+[catSeleccionada]: nuevaUrl
+}, { merge: true });
+
+imagenesCategorias[catSeleccionada] = nuevaUrl;
+
+alert("¡Foto de categoría actualizada con éxito! 🌸");
+
+document.getElementById("selectCategoriaCambio").value = "";
+document.getElementById("nuevaImagenCategoria").value = "";
+
+modalAdmin.classList.remove("activo");
+
+renderizarCategorias();
+
+}catch(error){
+
+alert("Error al actualizar la imagen: " + error.message);
+
+}
+
+};
+
+/*==================================
+CARGAR CONFIGURACIÓN DE CATEGORÍAS
+==================================*/
+
+async function cargarConfiguracionCategorias(){
+
+try{
+
+const docRef = doc(db, "config", "categorias");
+
+const docSnap = await getDoc(docRef);
+
+if(docSnap.exists()){
+
+const data = docSnap.data();
+
+if(data.Anillos) imagenesCategorias["Anillos"] = data.Anillos;
+
+if(data.Collares) imagenesCategorias["Collares"] = data.Collares;
+
+if(data.Aros) imagenesCategorias["Aros"] = data.Aros;
+
+if(data.Pulseras) imagenesCategorias["Pulseras"] = data.Pulseras;
+
+}
+
+}catch(e){
+
+console.log("Usando imágenes por defecto para categorías");
+
+}
+
+renderizarCategorias();
+
+}
+
+/*==================================
+RENDERIZAR CATEGORÍAS
+==================================*/
+
+function renderizarCategorias(){
+
+gridCategorias.innerHTML = `
+
+<div class="categoria" onclick="filtrarPorCategoria('Anillos')">
+<div class="iconoAnimado">
+<img src="${imagenesCategorias['Anillos']}" alt="Anillos">
+</div>
+<h3>Anillos</h3>
+<p>Elegancia y brillo sutil para tus manos.</p>
+</div>
+
+<div class="categoria" onclick="filtrarPorCategoria('Collares')">
+<div class="iconoAnimado">
+<img src="${imagenesCategorias['Collares']}" alt="Collares">
+</div>
+<h3>Collares</h3>
+<p>Piezas únicas para destacar tu cuello con estilo.</p>
+</div>
+
+<div class="categoria" onclick="filtrarPorCategoria('Aros')">
+<div class="iconoAnimado">
+<img src="${imagenesCategorias['Aros']}" alt="Aros">
+</div>
+<h3>Aros</h3>
+<p>Diseños delicados que enmarcan tu rostro.</p>
+</div>
+
+<div class="categoria" onclick="filtrarPorCategoria('Pulseras')">
+<div class="iconoAnimado">
+<img src="${imagenesCategorias['Pulseras']}" alt="Pulseras">
+</div>
+<h3>Pulseras</h3>
+<p>Detalles encantadores para acompañar tus movimientos.</p>
+</div>
+
+`;
+
+}
+
+/*==================================
+ELIMINAR PRODUCTO (ADMIN)
+==================================*/
+
+async function eliminarProductoFirebase(id){
+
+if(confirm("¿Estás seguro de que deseas eliminar este producto?")){
+
+try{
+
+await deleteDoc(doc(db, "productos", id));
+
+alert("Producto eliminado con éxito 🗑️");
+
+cargarProductos();
+
+}catch(error){
+
+alert("Error al eliminar el producto: " + error.message);
+
+}
+
+}
+
+}
+
+window.eliminarProductoFirebase = eliminarProductoFirebase;
+
+/*==================================
+CARGAR PRODUCTOS
+==================================*/
+
+async function cargarProductos(){
+
+productos=[];
+
+const consulta=await getDocs(collection(db,"productos"));
+
+consulta.forEach((docu)=>{
+
+const p={
+
+id:docu.id,
+
+...docu.data()
+
+};
+
+productos.push(p);
+
+});
+
+renderizarProductos(productos);
+
+}
+
+/*==================================
+RENDERIZAR PRODUCTOS Y FILTROS
+==================================*/
+
+function renderizarProductos(arrayProductos){
+
+listaProductos.innerHTML="";
+
+const textoBusqueda = inputBuscador.value.toLowerCase();
+
+const productosFiltrados = arrayProductos.filter(p => 
+
+p.name.toLowerCase().includes(textoBusqueda) || 
+
+(p.category && p.category.toLowerCase().includes(textoBusqueda)) ||
+(p.description && p.description.toLowerCase().includes(textoBusqueda))
+
+);
+
+if(productosFiltrados.length === 0){
+
+listaProductos.innerHTML = `<p style="grid-column: 1/-1; text-align: center; color: #777; padding: 30px;">No se encontraron productos.</p>`;
+
+return;
+
+}
+
+productosFiltrados.forEach((p)=>{
+
+let botonEliminarHTML = "";
+
+if(esAdmin){
+
+botonEliminarHTML = `
+
+<button onclick="eliminarProductoFirebase('${p.id}')" class="btnEliminarProducto">
+
+Eliminar producto
+
+</button>
+
+`;
+
+}
+
+listaProductos.innerHTML+=`
+
+<div class="producto">
+
+<div class="contenedorImagenProducto">
+
+<img src="${p.img}" alt="${p.name}">
+
+</div>
+
+<h3>${p.name}</h3>
+
+<p>${p.description || ""}</p>
+
+<h4>$${p.price}</h4>
+
+<button onclick="agregarCarrito('${p.id}')">
+
+Agregar al carrito
+
+</button>
+
+${botonEliminarHTML}
+
+</div>
+
+`;
+
+});
+
+}
+
+// Función para filtrar al tocar una categoría
+window.filtrarPorCategoria = function(categoriaNombre){
+inputBuscador.value = categoriaNombre;
+renderizarProductos(productos);
+document.getElementById("productos").scrollIntoView({ behavior: "smooth" });
+};
+
+// Evento buscador en tiempo real
+inputBuscador.oninput = () => {
+
+renderizarProductos(productos);
+
+};
+
+// Botón Ver Todos
+btnVerTodos.onclick = () => {
+inputBuscador.value = "";
+renderizarProductos(productos);
+};
+
+window.agregarCarrito=agregarCarrito;
+
+/*==================================
+AGREGAR AL CARRITO
+==================================*/
+
+function agregarCarrito(id){
+
+const producto=productos.find(p=>p.id===id);
+
+if(!producto)return;
+
+const existe=carrito.find(p=>p.id===id);
+
+if(existe){
+
+existe.cantidad++;
+
+}else{
+
+carrito.push({
+
+...producto,
+
+cantidad:1
+
+});
+
+}
+
+guardarCarrito();
+
+mostrarCarrito();
+
+}
+
+window.agregarCarrito=agregarCarrito;
+
+/*==================================
+MOSTRAR CARRITO
+==================================*/
+
+function mostrarCarrito(){
+
+listaCarrito.innerHTML="";
+
+let total=0;
+
+carrito.forEach((producto,index)=>{
+
+total+=producto.price*producto.cantidad;
+
+listaCarrito.innerHTML+=`
+
+<div class="itemCarrito">
+
+<div>
+
+<b>${producto.name}</b>
+
+<br>
+
+$${producto.price}
+
+</div>
+
+<div>
+
+<button onclick="restarCantidad(${index})">-</button>
+
+<b>${producto.cantidad}</b>
+
+<button onclick="sumarCantidad(${index})">+</button>
+
+</div>
+
+<div>
+
+<button onclick="eliminarProducto(${index})">
+
+🗑️
+
+</button>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+totalCarrito.innerHTML="Total: $"+total;
+
+}
+
+/*==================================
+SUMAR CANTIDAD
+==================================*/
+
+function sumarCantidad(i){
+
+carrito[i].cantidad++;
+
+guardarCarrito();
+
+mostrarCarrito();
+
+}
+
+window.sumarCantidad=sumarCantidad;
+
+/*==================================
+RESTAR CANTIDAD
+==================================*/
+
+function restarCantidad(i){
+
+carrito[i].cantidad--;
+
+if(carrito[i].cantidad<=0){
+
+carrito.splice(i,1);
+
+}
+
+guardarCarrito();
+
+mostrarCarrito();
+
+}
+
+window.restarCantidad=restarCantidad;
+
+/*==================================
+ELIMINAR PRODUCTO DEL CARRITO
+==================================*/
+
+function eliminarProducto(i){
+
+carrito.splice(i,1);
+
+guardarCarrito();
+
+mostrarCarrito();
+
+}
+
+window.eliminarProducto=eliminarProducto;
+
+/*==================================
+LOCAL STORAGE
+==================================*/
+
+function guardarCarrito(){
+
+localStorage.setItem(
+
+"carritoLookPink",
+
+JSON.stringify(carrito)
+
+);
+
+}
+
+function cargarCarrito(){
+
+const datos=localStorage.getItem("carritoLookPink");
+
+if(datos){
+
+carrito=JSON.parse(datos);
+
+mostrarCarrito();
+
+}
+
+}
+
+/*==================================
+ENVIAR PEDIDO A WHATSAPP
+==================================*/
+
+document.getElementById("enviarWhatsapp").onclick=()=>{
+
+if(carrito.length===0){
+
+alert("Tu carrito está vacío.");
+
+return;
+
+}
+
+let mensaje="🌸 *Pedido LOOKPINK* %0A%0A";
+
+let total=0;
+
+carrito.forEach(producto=>{
+
+const subtotal=producto.price*producto.cantidad;
+
+total+=subtotal;
+
+mensaje+=
+
+"• "+producto.name+
+
+"%0A";
+
+mensaje+="Cantidad: "+producto.cantidad+"%0A";
+
+mensaje+="Subtotal: $"+subtotal+"%0A%0A";
+
+});
+
+mensaje+="*TOTAL: $"+total+"*";
+
+window.open(
+
+"https://wa.me/56921637749?text="+mensaje,
+
+"_blank"
+
+);
+
+};
+
+/*==================================
+BOTÓN VER PRODUCTOS
+==================================*/
+
+const verProductos=document.getElementById("verProductos");
+
+if(verProductos){
+
+verProductos.onclick=()=>{
+
+document.getElementById("productos").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+};
+
+}
+
+/*==================================
+CIERRE AUTOMÁTICO DE MODALES
+==================================*/
+
+window.onclick=(e)=>{
+
+if(e.target===modalLogin){
+
+modalLogin.classList.remove("activo");
+
+}
+
+if(e.target===modalAdmin){
+
+modalAdmin.classList.remove("activo");
+
+}
+
+};
+
+/*==================================
+CARGAR AL INICIAR
+==================================*/
+
+cargarConfiguracionCategorias();
+
+cargarProductos();
+
+cargarCarrito();
+
+/*==================================
+FIN DEL SCRIPT
+==================================*/
+
+</script>
+
+</body>
+
+</html>
